@@ -1,0 +1,9 @@
+# Core scientific computing and simulation dependencies
+numpy>=1.24.0,<2.0.0
+scipy>=1.11.0
+matplotlib>=3.8.0
+gymnasium>=0.29.0
+torch>=2.1.0
+
+# Optional: required only for training/evaluating the frozen EMADRL PPO lower-level policy
+# ray[rllib]==2.40.0
